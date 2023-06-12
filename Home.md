@@ -4,7 +4,7 @@ Welcome to the HECTR wiki!
 
 - [Introduction](#Introduction)
 - [Design](#Design)
-- [Low-Leveled Implementation Detais](#Low-Leveled Implementation Detais)
+- [Low-Leveled Implementation Detais](#Low-Leveled-Implementation-Detais)
 - [Results](#Results)
 
 ## Introduction
